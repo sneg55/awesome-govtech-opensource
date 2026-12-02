@@ -201,6 +201,7 @@ Public transit software is covered in depth by Awesome Transit, listed under [Re
 - [Find Case Law](https://github.com/nationalarchives/ds-caselaw-public-ui) - Public frontend of The National Archives service for UK court judgments.
 - [Access to Justice](https://github.com/digitalservicebund/a2j-rechtsantragstelle) - Online court application services of the German Federal Ministry of Justice.
 - [Open Parliament TV](https://github.com/OpenParliamentTV/OpenParliamentTV-Platform) - Search and synchronized video for parliamentary debates.
+- [Federal Register Regulations MCP](https://github.com/theluckystrike/federal-register-regulations-mcp) - Open-source Model Context Protocol (MCP) server exposing U.S. Federal Register rules, proposed rules, executive orders, agency notices, and public inspection filings directly from the federalregister.gov public API.
 
 ## Elections
 
