@@ -234,6 +234,7 @@ Public transit software is covered in depth by Awesome Transit, listed under [Re
 - [MoJ Cloud Platform](https://github.com/ministryofjustice/cloud-platform) - Hosting platform of the UK Ministry of Justice.
 - [publiccode.yml Crawler](https://github.com/publiccodeyml/publiccode-crawler) - Crawler that builds the Developers Italia public software catalog.
 - [Open Resource Exchange](https://github.com/canada-ca/ore-ero) - Government of Canada catalog of open source software and resources.
+- [PICEE-PA](https://github.com/valeriolombardi/governed-ai-pa) - Fail-closed Python runtime guard, MCP middleware, and SHA-256 Merkle audit ledger for public-sector AI governance.
 
 ## Related Lists
 
