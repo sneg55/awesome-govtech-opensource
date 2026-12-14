@@ -172,7 +172,6 @@ Public transit software is covered in depth by Awesome Transit, listed under [Re
 - [California Benefits Recommender](https://github.com/cagov/benefits-recommender) - Embeddable widget that links residents to benefit programs from California state websites.
 - [ACCESS NYC](https://github.com/CityOfNewYork/ACCESS-NYC) - Benefits screening and program finder for New York City residents.
 - [OpenFisca](https://github.com/openfisca/openfisca-core) - Rules-as-code engine for modeling tax and benefit systems.
-- [Aides Jeunes](https://github.com/DNUM-SocialGouv/aides-jeunes) - Simulator of French social benefits for young people, built on OpenFisca.
 - [Mon Entreprise](https://github.com/betagouv/mon-entreprise) - Social contribution and tax simulators for French businesses, run by Urssaf.
 - [Publicodes](https://github.com/publicodes/publicodes) - Declarative language for writing rules as code.
 - [OpenSPP](https://github.com/OpenSPP/openspp-modules) - Social protection management information system built as Odoo modules.
