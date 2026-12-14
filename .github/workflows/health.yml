@@ -16,11 +16,24 @@ jobs:
           fail: true
   stale:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python scripts/check_stale.py readme.md
+      - id: check
+        run: python scripts/check_stale.py readme.md --prune-report prune-report.md
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - if: failure() && hashFiles('prune-report.md') != ''
+        uses: peter-evans/create-pull-request@v8
+        with:
+          branch: health/remove-dead-entries
+          delete-branch: true
+          add-paths: readme.md
+          commit-message: Remove entries flagged by the health check
+          title: Remove entries flagged by the health check
+          body-path: prune-report.md
