@@ -2,7 +2,7 @@
 
 > Open source software that public bodies run to deliver services.
 
-Coverage is global, with the deepest coverage of US federal, state and local government. Within each section, US projects come first. Every entry is maintained, openly licensed and in real use. See the [inclusion criteria](contributing.md#inclusion-criteria).
+Coverage is global, with the deepest coverage of US federal, state and local government. Within each section, US projects come first. Every entry is actively maintained, openly licensed and in real use. See the [inclusion criteria](contributing.md#inclusion-criteria).
 
 ## Contents
 
