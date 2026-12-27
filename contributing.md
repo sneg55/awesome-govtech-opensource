@@ -9,6 +9,7 @@ An entry must meet all of these:
 - Software. Standards, specifications and schemas are not listed on their own; list the software that implements them.
 - Licensed under an OSI-approved license or a public domain dedication.
 - At least 2 months old when submitted, counted from the creation date of the repository.
+- At least 10 stars on GitHub when submitted, or a link showing a public body that runs it.
 - Actively maintained: not archived, with a commit in the last 12 months.
 - Documented well enough that a public body could evaluate and run it.
 - Shows real use: a government deployment, a public live demo, or for libraries, a published release.
